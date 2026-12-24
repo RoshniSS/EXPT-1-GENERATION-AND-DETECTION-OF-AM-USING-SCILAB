@@ -59,12 +59,17 @@ PROCEDURE
  Type your code in New Editor 
  Save the file 
 # TABULATION
+<img width="1576" height="942" alt="image" src="https://github.com/user-attachments/assets/56da5bc5-c783-4cbf-913c-ba52ca67e23f" />
 
 # CALCULATION
+<img width="845" height="1290" alt="image" src="https://github.com/user-attachments/assets/1780c8e0-218d-4d0b-be30-37bdb2ae4dd8" />
+<img width="872" height="1339" alt="image" src="https://github.com/user-attachments/assets/b808ac55-b28c-401c-b28a-c0ade4f9298a" />
 
 # MODEL GRAPH 
+<img width="1356" height="841" alt="image" src="https://github.com/user-attachments/assets/f13eb366-f4b9-4e94-8191-a0d74ba0fdcb" />
 
 # RESULT
+<img width="1600" height="587" alt="image" src="https://github.com/user-attachments/assets/aeaecbeb-3a09-4d14-975d-77ed0814de77" />
 
 
 
