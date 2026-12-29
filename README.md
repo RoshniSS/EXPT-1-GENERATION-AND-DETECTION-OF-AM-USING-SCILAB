@@ -58,6 +58,35 @@ PROCEDURE
  Open SCILAB in System 
  Type your code in New Editor 
  Save the file 
+# CODE
+<pre>
+clc;
+clear;
+close;
+
+Em = 15;
+Fm = 500;
+Ec = 30;
+Fc = 5000;
+Fs = 50000;
+
+t = 0:1/Fs:3/Fm;
+
+Am = Em .* sin(2 * %pi * Fm * t);
+subplot(3,1,1);
+plot(t, Am);
+title("Message Signal");
+
+C = Ec * sin(2 * %pi * Fc * t);
+subplot(3,1,2);
+plot(t, C);
+title("Carrier Signal");
+
+Eam = (Ec + Am) .* cos(2 * %pi * Fc * t);
+subplot(3,1,3);
+plot(t, Eam);
+title("AM Wave");  
+</pre>
 # TABULATION
 <img width="1576" height="942" alt="image" src="https://github.com/user-attachments/assets/56da5bc5-c783-4cbf-913c-ba52ca67e23f" />
 
