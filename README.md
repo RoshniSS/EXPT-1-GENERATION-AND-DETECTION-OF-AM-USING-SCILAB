@@ -98,6 +98,8 @@ title("AM Wave");
 <img width="1356" height="841" alt="image" src="https://github.com/user-attachments/assets/f13eb366-f4b9-4e94-8191-a0d74ba0fdcb" />
 
 # RESULT
+<img width="1280" height="624" alt="image" src="https://github.com/user-attachments/assets/960087b8-8fb0-43f0-a4d2-f1866bfb2910" />
+
 <img width="1600" height="587" alt="image" src="https://github.com/user-attachments/assets/aeaecbeb-3a09-4d14-975d-77ed0814de77" />
 
 
